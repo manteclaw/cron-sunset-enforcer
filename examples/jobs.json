@@ -1,0 +1,21 @@
+{
+  "jobs": [
+    {
+      "name": "example-daily-report",
+      "cadence": "daily",
+      "owner": "ops",
+      "sunset": "2027-02-01"
+    },
+    {
+      "name": "example-old-watcher",
+      "cadence": "hourly",
+      "owner": "ops",
+      "sunset": "2026-01-01"
+    },
+    {
+      "name": "example-no-sunset",
+      "cadence": "weekly",
+      "owner": "ops"
+    }
+  ]
+}
